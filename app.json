@@ -1,0 +1,49 @@
+{
+    "expo": {
+        "name": "FleetPanda Driver",
+        "slug": "fleetpanda-driver",
+        "version": "1.0.0",
+        "orientation": "portrait",
+        "userInterfaceStyle": "automatic",
+        "newArchEnabled": true,
+        "ios": {
+            "supportsTablet": false,
+            "bundleIdentifier": "com.fleetpanda.driver",
+            "infoPlist": {
+                "NSLocationAlwaysAndWhenInUseUsageDescription": "We need your location to track deliveries and provide real-time updates to dispatch.",
+                "NSLocationWhenInUseUsageDescription": "We need your location to show your position on the delivery map.",
+                "NSLocationAlwaysUsageDescription": "We need background location access to continue tracking during active shifts.",
+                "UIBackgroundModes": [
+                    "location",
+                    "fetch",
+                    "remote-notification"
+                ]
+            }
+        },
+        "android": {
+            "package": "com.fleetpanda.driver",
+            "permissions": [
+                "ACCESS_FINE_LOCATION",
+                "ACCESS_COARSE_LOCATION",
+                "ACCESS_BACKGROUND_LOCATION",
+                "FOREGROUND_SERVICE",
+                "FOREGROUND_SERVICE_LOCATION",
+                "RECEIVE_BOOT_COMPLETED",
+                "VIBRATE"
+            ]
+        },
+        "plugins": [
+            [
+                "expo-location",
+                {
+                    "locationAlwaysAndWhenInUsePermission": "We need your location to track deliveries and provide real-time updates to dispatch.",
+                    "locationAlwaysPermission": "We need background location access to continue tracking during active shifts.",
+                    "locationWhenInUsePermission": "We need your location to show your position on the delivery map.",
+                    "isAndroidBackgroundLocationEnabled": true,
+                    "isAndroidForegroundServiceEnabled": true
+                }
+            ],
+            "expo-secure-store"
+        ]
+    }
+}
